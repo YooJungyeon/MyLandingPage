@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Khám phá ưu đãi vé máy bay, khách sạn và trải nghiệm du lịch hấp dẫn trên Traveloka.">
-    <title>Wanderly - Ưu đãi du lịch Traveloka</title>
+    <meta name="description" content="Khám phá ưu đãi vé máy bay, khách sạn và trải nghiệm du lịch trên Traveloka.">
+    <title>Wanderly - Khám phá ưu đãi du lịch</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,301 +14,252 @@
     <style>
         :root {
             --blue: #0879e8;
-            --blue-dark: #0758ad;
             --navy: #102a43;
-            --orange: #ff721b;
-            --text: #17324d;
-            --muted: #6b7c8f;
-            --light: #f5f9fd;
-            --line: #e3edf6;
+            --orange: #f56b25;
+            --text: #21384d;
+            --muted: #708090;
+            --bg: #f7fafc;
+            --line: #e5edf3;
             --white: #fff;
-            --shadow: 0 18px 45px rgba(19, 65, 105, .11);
+            --shadow: 0 12px 30px rgba(25, 65, 100, .09);
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
-        html {
-            scroll-behavior: smooth;
-        }
+        html { scroll-behavior: smooth; }
 
         body {
             overflow-x: hidden;
             color: var(--text);
-            background: var(--light);
+            background: var(--bg);
             font-family: "Be Vietnam Pro", sans-serif;
         }
 
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        img {
-            display: block;
-            width: 100%;
-        }
+        a { color: inherit; text-decoration: none; }
+        img { display: block; width: 100%; }
 
         .container {
-            width: min(1140px, 92%);
+            width: min(1060px, 91%);
             margin: auto;
         }
 
         .hero {
-            position: relative;
-            min-height: 650px;
-            overflow: hidden;
+            min-height: 575px;
             color: var(--white);
             background:
-                linear-gradient(90deg, rgba(7, 41, 79, .94) 0%, rgba(7, 67, 125, .72) 46%, rgba(7, 67, 125, .18) 100%),
-                url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=88") center/cover;
-        }
-
-        .hero::before {
-            content: "";
-            position: absolute;
-            right: 7%;
-            bottom: -150px;
-            width: 480px;
-            height: 480px;
-            border: 1px solid rgba(255, 255, 255, .2);
-            border-radius: 50%;
-            box-shadow:
-                0 0 0 45px rgba(255, 255, 255, .06),
-                0 0 0 90px rgba(255, 255, 255, .04);
+                linear-gradient(90deg, rgba(8, 39, 72, .9), rgba(8, 65, 120, .52) 58%, rgba(8, 65, 120, .15)),
+                url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1900&q=88") center/cover;
         }
 
         .navbar {
-            position: relative;
-            z-index: 1;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 78px;
-            border-bottom: 1px solid rgba(255, 255, 255, .2);
+            height: 70px;
+            border-bottom: 1px solid rgba(255,255,255,.22);
         }
 
         .logo {
             display: flex;
             align-items: center;
-            gap: 11px;
-            font-size: 1.3rem;
+            gap: 10px;
+            font-size: 1.18rem;
             font-weight: 800;
         }
 
         .logo-mark {
             display: grid;
-            width: 39px;
-            height: 39px;
+            width: 35px;
+            height: 35px;
             place-items: center;
-            border-radius: 11px;
-            color: var(--white);
+            border-radius: 9px;
+            color: #fff;
             background: var(--orange);
             transform: rotate(-8deg);
         }
 
-        .logo-mark i {
-            transform: rotate(8deg);
-        }
+        .logo-mark i { transform: rotate(8deg); }
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 30px;
-            font-size: .88rem;
+            gap: 25px;
+            font-size: .82rem;
             font-weight: 600;
         }
 
-        .nav-links a {
-            opacity: .9;
-            transition: .2s;
-        }
-
-        .nav-links a:hover {
-            color: #ffd2b5;
-            opacity: 1;
-        }
+        .nav-links a { opacity: .9; }
+        .nav-links a:hover { color: #ffd0b5; }
 
         .nav-cta {
-            padding: 10px 18px;
-            border: 1px solid rgba(255, 255, 255, .65);
-            border-radius: 6px;
+            padding: 9px 15px;
+            border: 1px solid rgba(255,255,255,.7);
+            border-radius: 5px;
         }
 
         .hero-content {
-            position: relative;
-            z-index: 1;
-            max-width: 650px;
-            padding: 120px 0 145px;
+            max-width: 610px;
+            padding: 105px 0 115px;
         }
 
         .eyebrow {
-            display: inline-flex;
+            display: flex;
             align-items: center;
-            gap: 9px;
-            margin-bottom: 22px;
+            gap: 8px;
+            margin-bottom: 17px;
             color: #dceeff;
-            font-size: .82rem;
+            font-size: .78rem;
             font-weight: 700;
-            letter-spacing: .2px;
         }
 
-        .eyebrow i {
-            color: #ffb180;
-        }
+        .eyebrow i { color: #ffc09b; }
 
         h1 {
-            margin-bottom: 22px;
-            font-size: clamp(2.5rem, 5.5vw, 4.5rem);
-            line-height: 1.08;
-            letter-spacing: -2px;
+            max-width: 590px;
+            margin-bottom: 18px;
+            font-size: clamp(2.35rem, 5vw, 4rem);
+            line-height: 1.1;
+            letter-spacing: -1.8px;
         }
 
-        h1 span {
-            color: #ffb180;
-        }
+        h1 span { color: #ffc09b; }
 
         .hero-description {
-            max-width: 590px;
-            margin-bottom: 32px;
-            color: rgba(255, 255, 255, .86);
-            font-size: 1.03rem;
-            line-height: 1.8;
+            max-width: 550px;
+            margin-bottom: 26px;
+            color: rgba(255,255,255,.86);
+            font-size: .96rem;
+            line-height: 1.75;
         }
 
         .button {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-            padding: 15px 24px;
-            border-radius: 6px;
-            color: var(--white);
+            gap: 9px;
+            padding: 13px 20px;
+            border-radius: 5px;
+            color: #fff;
             background: var(--orange);
-            box-shadow: 0 10px 23px rgba(255, 114, 27, .3);
+            box-shadow: 0 8px 18px rgba(245,107,37,.28);
+            font-size: .86rem;
             font-weight: 800;
             transition: .25s;
         }
 
         .button:hover {
-            background: #e95f0b;
-            transform: translateY(-3px);
+            background: #dc5818;
+            transform: translateY(-2px);
         }
 
         .hero-note {
-            margin-top: 16px;
-            color: rgba(255, 255, 255, .68);
-            font-size: .76rem;
+            margin-top: 13px;
+            color: rgba(255,255,255,.7);
+            font-size: .7rem;
         }
 
         .trust-bar {
             position: relative;
             z-index: 2;
-            margin-top: -55px;
+            margin-top: -38px;
         }
 
         .trust-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            padding: 25px;
+            padding: 18px 20px;
             border: 1px solid var(--line);
-            border-radius: 10px;
-            background: var(--white);
+            border-radius: 8px;
+            background: #fff;
             box-shadow: var(--shadow);
         }
 
         .trust-item {
             display: flex;
             align-items: center;
-            gap: 14px;
-            padding: 5px 22px;
+            gap: 12px;
+            padding: 4px 18px;
             border-right: 1px solid var(--line);
         }
 
-        .trust-item:last-child {
-            border: 0;
-        }
+        .trust-item:last-child { border: 0; }
 
         .icon-box {
             display: grid;
-            width: 44px;
-            height: 44px;
+            width: 40px;
+            height: 40px;
             flex: 0 0 auto;
             place-items: center;
-            border-radius: 8px;
+            border-radius: 7px;
             color: var(--blue);
-            background: #e8f3ff;
-            font-size: 1.1rem;
+            background: #eaf4ff;
+            font-size: 1rem;
         }
 
         .trust-item strong {
             display: block;
-            margin-bottom: 4px;
-            font-size: .92rem;
+            margin-bottom: 3px;
+            font-size: .83rem;
         }
 
         .trust-item span {
             color: var(--muted);
-            font-size: .76rem;
+            font-size: .69rem;
         }
 
-        section {
-            padding: 92px 0;
-        }
+        section { padding: 68px 0; }
 
         .section-heading {
-            max-width: 690px;
-            margin: 0 auto 42px;
+            max-width: 620px;
+            margin: 0 auto 29px;
             text-align: center;
         }
 
         .section-tag {
             display: inline-block;
-            margin-bottom: 13px;
+            margin-bottom: 9px;
             color: var(--blue);
-            font-size: .76rem;
+            font-size: .7rem;
             font-weight: 800;
-            letter-spacing: .8px;
+            letter-spacing: .7px;
         }
 
         h2 {
-            margin-bottom: 13px;
+            margin-bottom: 9px;
             color: var(--navy);
-            font-size: clamp(1.9rem, 4vw, 2.7rem);
+            font-size: clamp(1.75rem, 3.5vw, 2.35rem);
             line-height: 1.2;
         }
 
         .section-heading p {
             color: var(--muted);
+            font-size: .86rem;
             line-height: 1.7;
         }
 
         .offer-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 23px;
+            gap: 18px;
         }
 
         .offer-card {
             overflow: hidden;
             border: 1px solid var(--line);
-            border-radius: 10px;
-            background: var(--white);
-            box-shadow: 0 10px 28px rgba(19, 65, 105, .06);
-            transition: .3s;
+            border-radius: 8px;
+            background: #fff;
+            box-shadow: 0 7px 20px rgba(19,65,105,.05);
+            transition: .25s;
         }
 
         .offer-card:hover {
-            transform: translateY(-6px);
+            transform: translateY(-4px);
             box-shadow: var(--shadow);
         }
 
         .offer-image {
             position: relative;
-            height: 195px;
+            height: 175px;
             overflow: hidden;
         }
 
@@ -318,221 +269,223 @@
             transition: .4s;
         }
 
-        .offer-card:hover .offer-image img {
-            transform: scale(1.06);
-        }
+        .offer-card:hover img { transform: scale(1.05); }
 
         .offer-label {
             position: absolute;
-            bottom: 14px;
-            left: 14px;
+            bottom: 11px;
+            left: 11px;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            padding: 8px 12px;
-            border-radius: 5px;
-            color: var(--white);
-            background: rgba(16, 42, 67, .88);
-            font-size: .75rem;
+            gap: 7px;
+            padding: 7px 10px;
+            border-radius: 4px;
+            color: #fff;
+            background: rgba(16,42,67,.88);
+            font-size: .68rem;
             font-weight: 700;
         }
 
-        .offer-content {
-            padding: 22px;
-        }
+        .offer-content { padding: 17px 18px 19px; }
 
         .offer-content h3 {
-            margin-bottom: 9px;
+            margin-bottom: 7px;
             color: var(--navy);
-            font-size: 1.1rem;
+            font-size: .98rem;
         }
 
         .offer-content p {
-            min-height: 48px;
+            min-height: 43px;
             color: var(--muted);
-            font-size: .86rem;
-            line-height: 1.65;
+            font-size: .77rem;
+            line-height: 1.6;
         }
 
         .offer-link {
             display: inline-flex;
             align-items: center;
             gap: 7px;
-            margin-top: 18px;
+            margin-top: 14px;
             color: var(--blue);
-            font-size: .86rem;
+            font-size: .76rem;
             font-weight: 800;
         }
 
-        .offer-link i {
-            font-size: .75rem;
-            transition: .2s;
+        .offer-link i { transition: .2s; }
+        .offer-link:hover i { transform: translateX(4px); }
+
+        .destinations {
+            padding-top: 12px;
+            background: #fff;
         }
 
-        .offer-link:hover i {
-            transform: translateX(4px);
+        .destination-grid {
+            display: grid;
+            grid-template-columns: 1.3fr .85fr .85fr;
+            grid-template-rows: 150px 150px;
+            gap: 12px;
         }
 
-        .benefits {
-            background: var(--white);
+        .destination {
+            position: relative;
+            overflow: hidden;
+            min-height: 145px;
+            border-radius: 8px;
         }
+
+        .destination:first-child { grid-row: 1 / 3; }
+
+        .destination img {
+            height: 100%;
+            object-fit: cover;
+            transition: .4s;
+        }
+
+        .destination:hover img { transform: scale(1.06); }
+
+        .destination::after {
+            content: "";
+            position: absolute;
+            inset: 35% 0 0;
+            background: linear-gradient(transparent, rgba(0,0,0,.7));
+        }
+
+        .destination-info {
+            position: absolute;
+            z-index: 1;
+            right: 15px;
+            bottom: 13px;
+            left: 15px;
+            color: #fff;
+        }
+
+        .destination-info strong {
+            display: block;
+            font-size: 1rem;
+        }
+
+        .destination-info span { font-size: .7rem; opacity: .85; }
+
+        .benefits { background: var(--bg); }
 
         .benefit-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 17px;
+            gap: 13px;
         }
 
         .benefit {
-            padding: 27px 20px;
+            padding: 22px 15px;
             border: 1px solid var(--line);
-            border-radius: 9px;
+            border-radius: 8px;
+            background: #fff;
             text-align: center;
         }
 
-        .benefit .icon-box {
-            margin: 0 auto 16px;
-        }
-
-        .benefit h3 {
-            margin-bottom: 8px;
-            font-size: .96rem;
-        }
+        .benefit .icon-box { margin: 0 auto 12px; }
+        .benefit h3 { margin-bottom: 6px; font-size: .86rem; }
 
         .benefit p,
         .step p {
             color: var(--muted);
-            font-size: .83rem;
-            line-height: 1.65;
+            font-size: .74rem;
+            line-height: 1.6;
         }
 
         .steps {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-top: 40px;
+            gap: 16px;
         }
 
         .step {
-            position: relative;
-            padding: 28px;
+            padding: 22px;
             border: 1px solid var(--line);
-            border-radius: 9px;
-            background: var(--white);
+            border-radius: 8px;
+            background: #fff;
         }
 
         .step-number {
             display: grid;
-            width: 36px;
-            height: 36px;
-            margin-bottom: 17px;
+            width: 31px;
+            height: 31px;
+            margin-bottom: 13px;
             place-items: center;
             border-radius: 50%;
-            color: var(--white);
+            color: #fff;
             background: var(--blue);
-            font-size: .9rem;
+            font-size: .78rem;
             font-weight: 800;
         }
 
         .step h3 {
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             color: var(--navy);
+            font-size: .92rem;
         }
 
         .cta {
-            padding: 78px 0;
-            color: var(--white);
+            padding: 58px 0;
+            color: #fff;
             background:
-                linear-gradient(90deg, rgba(5, 58, 113, .92), rgba(8, 121, 232, .72)),
-                url("https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=1800&q=88") center/cover;
+                linear-gradient(rgba(6,58,113,.78), rgba(6,58,113,.78)),
+                url("https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=1800&q=85") center/cover;
             text-align: center;
         }
 
-        .cta h2 {
-            color: var(--white);
-        }
-
+        .cta h2 { color: #fff; }
         .cta p {
-            max-width: 650px;
-            margin: 0 auto 27px;
-            color: rgba(255, 255, 255, .86);
+            max-width: 590px;
+            margin: 0 auto 21px;
+            color: rgba(255,255,255,.85);
+            font-size: .84rem;
             line-height: 1.7;
         }
 
         .disclosure {
-            padding: 21px 0;
+            padding: 17px 0;
             color: #718096;
             background: #eaf2fa;
-            font-size: .74rem;
-            line-height: 1.7;
+            font-size: .68rem;
+            line-height: 1.65;
             text-align: center;
         }
 
         footer {
-            padding: 24px 0;
+            padding: 19px 0;
             color: #718096;
-            background: var(--light);
-            font-size: .8rem;
+            background: var(--bg);
+            font-size: .72rem;
             text-align: center;
         }
 
-        @media (max-width: 850px) {
-            .nav-links a:not(.nav-cta) {
-                display: none;
-            }
-
-            .offer-grid,
-            .benefit-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .steps {
-                grid-template-columns: 1fr;
-            }
+        @media (max-width: 800px) {
+            .nav-links a:not(.nav-cta) { display: none; }
+            .offer-grid, .benefit-grid { grid-template-columns: repeat(2, 1fr); }
+            .destination-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: 160px 160px; }
+            .destination:first-child { grid-row: auto; }
         }
 
-        @media (max-width: 580px) {
-            .navbar {
-                height: 70px;
-            }
-
-            .hero {
-                min-height: 610px;
-                background-position: 62% center;
-            }
-
-            .hero-content {
-                padding: 90px 0 120px;
-            }
-
-            h1 {
-                letter-spacing: -1px;
-            }
-
-            .trust-grid,
-            .offer-grid,
-            .benefit-grid {
-                grid-template-columns: 1fr;
-            }
-
+        @media (max-width: 560px) {
+            .hero { min-height: 570px; background-position: 62% center; }
+            .hero-content { padding: 88px 0 105px; }
+            h1 { letter-spacing: -1px; }
+            .trust-grid, .offer-grid, .benefit-grid, .steps { grid-template-columns: 1fr; }
             .trust-item {
-                padding: 10px 0;
+                padding: 9px 0;
                 border-right: 0;
                 border-bottom: 1px solid var(--line);
             }
-
-            .trust-item:last-child {
-                border-bottom: 0;
+            .trust-item:last-child { border-bottom: 0; }
+            .destination-grid {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 135px 135px 135px;
             }
-
-            section {
-                padding: 70px 0;
+            .destination:first-child {
+                grid-column: 1 / 3;
+                grid-row: auto;
             }
-
-            .offer-card {
-                max-width: 430px;
-                margin: auto;
-            }
+            section { padding: 54px 0; }
         }
     </style>
 </head>
@@ -547,23 +500,24 @@
                 </a>
 
                 <div class="nav-links">
-                    <a href="#offers">Ưu đãi</a>
+                    <a href="#offers">Danh mục</a>
+                    <a href="#destinations">Điểm đến</a>
                     <a href="#how-it-works">Cách hoạt động</a>
-                    <a class="nav-cta" href="#start">Bắt đầu ngay</a>
+                    <a class="nav-cta" href="#start">Khám phá ngay</a>
                 </div>
             </nav>
 
             <div class="hero-content">
                 <div class="eyebrow">
-                    <i class="fa-solid fa-ticket"></i>
-                    Tuyển chọn ưu đãi du lịch nổi bật
+                    <i class="fa-solid fa-suitcase-rolling"></i>
+                    Gợi ý cho chuyến đi sắp tới
                 </div>
 
-                <h1>Đi xa hơn với những lựa chọn <span>tiết kiệm hơn.</span></h1>
+                <h1>Chuyến đi đáng nhớ bắt đầu từ một lựa chọn <span>đúng lúc.</span></h1>
 
                 <p class="hero-description">
-                    Wanderly giúp bạn khám phá vé máy bay, khách sạn và trải nghiệm
-                    du lịch phù hợp trên Traveloka — nhanh chóng, rõ ràng và tiện lợi.
+                    Wanderly chọn lọc các danh mục du lịch được yêu thích để bạn dễ dàng
+                    tham khảo vé máy bay, khách sạn và trải nghiệm trên Traveloka.
                 </p>
 
                 <a class="button" href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" target="_blank" rel="sponsored noopener">
@@ -573,7 +527,7 @@
 
                 <p class="hero-note">
                     <i class="fa-solid fa-arrow-right"></i>
-                    Bạn sẽ được chuyển đến website Traveloka để xem thông tin và đặt dịch vụ.
+                    Bạn sẽ được chuyển sang Traveloka để xem thông tin và đặt dịch vụ.
                 </p>
             </div>
         </div>
@@ -583,26 +537,26 @@
         <div class="container">
             <div class="trust-grid">
                 <div class="trust-item">
-                    <div class="icon-box"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <div class="icon-box"><i class="fa-solid fa-compass"></i></div>
                     <div>
-                        <strong>Dễ dàng lựa chọn</strong>
-                        <span>Tổng hợp ưu đãi nổi bật</span>
+                        <strong>Dễ dàng khám phá</strong>
+                        <span>Các lựa chọn được phân loại rõ ràng</span>
                     </div>
                 </div>
 
                 <div class="trust-item">
-                    <div class="icon-box"><i class="fa-solid fa-wallet"></i></div>
+                    <div class="icon-box"><i class="fa-solid fa-tags"></i></div>
                     <div>
-                        <strong>Tối ưu chi phí</strong>
-                        <span>Nhiều chương trình khuyến mãi</span>
+                        <strong>Tham khảo ưu đãi</strong>
+                        <span>Nhiều chương trình du lịch hấp dẫn</span>
                     </div>
                 </div>
 
                 <div class="trust-item">
-                    <div class="icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="icon-box"><i class="fa-solid fa-clock"></i></div>
                     <div>
-                        <strong>Đặt dịch vụ an tâm</strong>
-                        <span>Thực hiện trực tiếp trên Traveloka</span>
+                        <strong>Tiết kiệm thời gian</strong>
+                        <span>Không cần mất nhiều thời gian tìm kiếm ban đầu.</span>
                     </div>
                 </div>
             </div>
@@ -613,20 +567,20 @@
         <section id="offers">
             <div class="container">
                 <div class="section-heading">
-                    <span class="section-tag">ƯU ĐÃI ĐÁNG CHÚ Ý</span>
-                    <h2>Chọn điều bạn cần cho chuyến đi</h2>
-                    <p>Khám phá các danh mục phổ biến trên Traveloka và bắt đầu lên kế hoạch cho hành trình tiếp theo.</p>
+                    <span class="section-tag">KHÁM PHÁ DỊCH VỤ</span>
+                    <h2>Mọi thứ cho một chuyến đi trọn vẹn</h2>
+                    <p>Chọn danh mục phù hợp rồi xem thêm thông tin và ưu đãi trên Traveloka.</p>
                 </div>
 
                 <div class="offer-grid">
                     <article class="offer-card">
                         <div class="offer-image">
-                            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=85" alt="Máy bay đang bay trên bầu trời">
+                            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=85" alt="Máy bay trên bầu trời">
                             <span class="offer-label"><i class="fa-solid fa-plane"></i> Vé máy bay</span>
                         </div>
                         <div class="offer-content">
-                            <h3>Bay đến điểm đến yêu thích</h3>
-                            <p>Tham khảo nhiều chuyến bay và lựa chọn hành trình phù hợp với kế hoạch của bạn.</p>
+                            <h3>Bay đến nơi bạn muốn</h3>
+                            <p>Tham khảo chuyến bay và hành trình phù hợp với kế hoạch của bạn.</p>
                             <a class="offer-link" href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" target="_blank" rel="sponsored noopener">
                                 Xem vé máy bay <i class="fa-solid fa-arrow-right"></i>
                             </a>
@@ -635,12 +589,12 @@
 
                     <article class="offer-card">
                         <div class="offer-image">
-                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85" alt="Phòng khách sạn có hồ bơi">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85" alt="Khu nghỉ dưỡng có hồ bơi">
                             <span class="offer-label"><i class="fa-solid fa-hotel"></i> Khách sạn</span>
                         </div>
                         <div class="offer-content">
-                            <h3>Tìm nơi lưu trú lý tưởng</h3>
-                            <p>Khám phá khách sạn, resort và nơi nghỉ phù hợp cho mọi chuyến đi.</p>
+                            <h3>Tìm chỗ nghỉ ưng ý</h3>
+                            <p>Khám phá khách sạn, resort và những nơi lưu trú cho kỳ nghỉ.</p>
                             <a class="offer-link" href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" target="_blank" rel="sponsored noopener">
                                 Xem khách sạn <i class="fa-solid fa-arrow-right"></i>
                             </a>
@@ -649,14 +603,14 @@
 
                     <article class="offer-card">
                         <div class="offer-image">
-                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Bãi biển trong xanh">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Bãi biển nhiệt đới">
                             <span class="offer-label"><i class="fa-solid fa-umbrella-beach"></i> Trải nghiệm</span>
                         </div>
                         <div class="offer-content">
-                            <h3>Lấp đầy hành trình bằng niềm vui</h3>
-                            <p>Đặt tour, vé tham quan và các hoạt động thú vị cho chuyến đi.</p>
+                            <h3>Làm chuyến đi thú vị hơn</h3>
+                            <p>Chọn tour, vé tham quan và hoạt động cho hành trình sắp tới.</p>
                             <a class="offer-link" href="https://shorten.asia/rW7kTC41" target="_blank" rel="sponsored noopener">
-                                Khám phá trải nghiệm <i class="fa-solid fa-arrow-right"></i>
+                                Xem trải nghiệm <i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
                     </article>
@@ -664,66 +618,56 @@
             </div>
         </section>
 
-        <section class="benefits">
+        <section class="destinations" id="destinations">
             <div class="container">
                 <div class="section-heading">
-                    <span class="section-tag">VÌ SAO NÊN KHÁM PHÁ</span>
-                    <h2>Bắt đầu hành trình theo cách đơn giản hơn</h2>
-                    <p>Wanderly giúp bạn tiết kiệm thời gian khi tìm kiếm các dịch vụ du lịch phù hợp.</p>
+                    <span class="section-tag">CẢM HỨNG ĐI ĐÂU</span>
+                    <h2>Một vài nơi để bắt đầu mơ về chuyến đi</h2>
+                    <p>Từ biển xanh đến những thành phố nhộn nhịp, hành trình tiếp theo đang chờ bạn.</p>
                 </div>
 
-                <div class="benefit-grid">
-                    <div class="benefit">
-                        <div class="icon-box"><i class="fa-solid fa-tags"></i></div>
-                        <h3>Ưu đãi đa dạng</h3>
-                        <p>Dễ dàng tiếp cận nhiều chương trình khuyến mãi du lịch.</p>
-                    </div>
+                <div class="destination-grid">
+                    <a class="destination" href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" target="_blank" rel="sponsored noopener">
+                        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=85" alt="Vịnh Hạ Long">
+                        <div class="destination-info"><strong>Việt Nam</strong><span>Những chuyến đi gần nhà</span></div>
+                    </a>
 
-                    <div class="benefit">
-                        <div class="icon-box"><i class="fa-solid fa-bolt"></i></div>
-                        <h3>Tiết kiệm thời gian</h3>
-                        <p>Đi thẳng đến danh mục bạn đang quan tâm.</p>
-                    </div>
+                    <a class="destination" href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" target="_blank" rel="sponsored noopener">
+                        <img src="https://i0.wp.com/bloganchoi.com/wp-content/uploads/2023/06/anh-dai-dien-8.jpg" alt="Santorini">
+                        <div class="destination-info"><strong>Châu Âu</strong><span>Kiến trúc và văn hóa</span></div>
+                    </a>
 
-                    <div class="benefit">
-                        <div class="icon-box"><i class="fa-solid fa-globe-asia"></i></div>
-                        <h3>Nhiều điểm đến</h3>
-                        <p>Từ chuyến đi trong nước đến những hành trình quốc tế.</p>
-                    </div>
+                    <a class="destination" href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" target="_blank" rel="sponsored noopener">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=85" alt="Đường phố Nhật Bản">
+                        <div class="destination-info"><strong>Châu Á</strong><span>Ẩm thực và trải nghiệm</span></div>
+                    </a>
 
-                    <div class="benefit">
-                        <div class="icon-box"><i class="fa-solid fa-check"></i></div>
-                        <h3>Nền tảng quen thuộc</h3>
-                        <p>Thông tin và giao dịch được thực hiện trên Traveloka.</p>
-                    </div>
                 </div>
             </div>
         </section>
 
+
         <section id="how-it-works">
             <div class="container">
                 <div class="section-heading">
-                    <span class="section-tag">CÁCH BẮT ĐẦU</span>
-                    <h2>Ba bước để tìm ưu đãi phù hợp</h2>
+                    <h2>Chỉ vài bước để lên kế hoạch</h2>
                 </div>
 
                 <div class="steps">
                     <div class="step">
                         <div class="step-number">1</div>
-                        <h3>Chọn nhu cầu</h3>
-                        <p>Chọn vé máy bay, khách sạn hoặc trải nghiệm bạn muốn tìm.</p>
+                        <h3>Chọn điều bạn cần</h3>
+                        <p>Vé máy bay, khách sạn hoặc trải nghiệm cho chuyến đi.</p>
                     </div>
-
                     <div class="step">
                         <div class="step-number">2</div>
-                        <h3>Xem ưu đãi</h3>
-                        <p>Nhấn vào nút để được chuyển đến trang Traveloka tương ứng.</p>
+                        <h3>Xem thông tin</h3>
+                        <p>Nhấn vào liên kết để xem các lựa chọn trên Traveloka.</p>
                     </div>
-
                     <div class="step">
                         <div class="step-number">3</div>
-                        <h3>Hoàn tất trên Traveloka</h3>
-                        <p>Kiểm tra thông tin, chọn dịch vụ và đặt trực tiếp trên Traveloka.</p>
+                        <h3>Đặt trực tiếp</h3>
+                        <p>Kiểm tra thông tin và hoàn tất giao dịch trên Traveloka.</p>
                     </div>
                 </div>
             </div>
@@ -731,8 +675,8 @@
 
         <section class="cta" id="start">
             <div class="container">
-                <h2>Sẵn sàng cho chuyến đi tiếp theo?</h2>
-                <p>Khám phá những ưu đãi du lịch đang được quan tâm trên Traveloka ngay hôm nay.</p>
+                <h2>Hành trình tiếp theo của bạn sẽ là đâu?</h2>
+                <p>Tham khảo các lựa chọn du lịch và ưu đãi đang có trên Traveloka.</p>
                 <a class="button" href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" target="_blank" rel="sponsored noopener">
                     Khám phá Traveloka
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
@@ -749,8 +693,6 @@
         </div>
     </div>
 
-    <footer>
-        © 2026 Wanderly · Trang giới thiệu ưu đãi du lịch
-    </footer>
+    <footer>© 2026 Wanderly · Trang giới thiệu ưu đãi du lịch</footer>
 </body>
 </html>
