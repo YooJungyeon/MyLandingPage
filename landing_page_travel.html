@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Săn Vé Máy Bay & Khách Sạn Giá Rẻ | Deal Hời Du Lịch</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0071eb 0%, #00a0ff 100%);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: -30px auto 40px auto;
+            padding: 0 20px;
+        }
+        .deal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-header {
+            background: #eef3f8;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+            color: #0071eb;
+            font-size: 1.2rem;
+        }
+        .card-body {
+            padding: 20px;
+        }
+        .card-body ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        .card-body li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: #555;
+        }
+        .card-body li::before {
+            content: "✔ ";
+            color: #28a745;
+            font-weight: bold;
+        }
+        .price-tag {
+            font-size: 1.25rem;
+            color: #ff5722;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: block;
+            text-align: center;
+            background: #ff5722;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background: #e64a19;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Săn Vé Máy Bay & Khách Sạn Giá Rẻ</h1>
+        <p>Tổng hợp các deal du lịch tốt nhất, mã giảm giá độc quyền mỗi ngày!</p>
+    </header>
+
+    <div class="container">
+        <div class="deal-grid">
+            
+            <!-- Card 1: Vé máy bay -->
+            <div class="card">
+                <div class="card-header">✈️ Vé Máy Bay Nội Địa & Quốc Tế</div>
+                <div class="card-body">
+                    <ul>
+                        <li>So sánh giá vé hàng trăm hãng hàng không</li>
+                        <li>Cam kết giá tốt nhất, không phí ẩn</li>
+                        <li>Hoàn vé linh hoạt, hỗ trợ 24/7</li>
+                    </ul>
+                    <div class="price-tag">Giảm đến 300K</div>
+                    <a href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" class="btn" target="_blank">Đặt Vé Ngay</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Khách sạn -->
+            <div class="card">
+                <div class="card-header">🏨 Đặt Phòng Khách Sạn</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Hơn 1+ triệu khách sạn toàn cầu</li>
+                        <li>Thanh toán an toàn, đa dạng phương thức</li>
+                        <li>Đánh giá thực tế từ người dùng</li>
+                    </ul>
+                    <div class="price-tag">Ưu đãi tới 50%</div>
+                    <a href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" class="btn" target="_blank">Tìm Khách Sạn</a>
+                </div>
+            </div>
+
+            <!-- Card 3: Tour & Trải nghiệm -->
+            <div class="card">
+                <div class="card-header">🎢 Tour, Vé Vui Chơi & X,perience</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Vé tham quan các khu giải trí hàng đầu</li>
+                        <li>Tour du lịch trọn gói, tiện lợi</li>
+                        <li>Mã giảm giá độc quyền qua app</li>
+                    </ul>
+                    <div class="price-tag">Siêu sale cuối tuần</div>
+                    <a href="https://shorten.asia/rW7kTC41" class="btn" target="_blank">Khám Phá Ngay</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Săn Deal Du Lịch. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
