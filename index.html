@@ -4,111 +4,199 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Săn Vé Máy Bay & Khách Sạn Giá Rẻ | Deal Hời Du Lịch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --accent: #f97316;
+            --accent-hover: #ea580c;
+            --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+        }
+
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
-        @page {
-            size: A4;
-            margin: 0;
-        }
+
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7f6;
-            color: #333;
-            line-height: 1.6;
-        }
-        header {
-            background: linear-gradient(135deg, #0071eb 0%, #00a0ff 100%);
-            color: white;
-            text-align: center;
-            padding: 50px 20px;
-        }
-        header h1 {
-            font-size: 2.2rem;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-        header p {
-            font-size: 1.1rem;
-            opacity: 0.9;
-        }
-        .container {
-            max-width: 900px;
-            margin: -30px auto 40px auto;
-            padding: 0 20px;
-        }
-        .deal-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 20px;
-        }
-        .card {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-            transition: transform 0.3s ease;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            color: var(--text-main);
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            line-height: 1.6;
         }
-        .card:hover {
-            transform: translateY(-5px);
-        }
-        .card-header {
-            background: #eef3f8;
-            padding: 20px;
+
+        header {
+            background: var(--bg-gradient);
+            color: white;
             text-align: center;
-            font-weight: bold;
-            color: #0071eb;
-            font-size: 1.2rem;
+            padding: 60px 20px 80px 20px;
+            position: relative;
+            overflow: hidden;
         }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 30px;
+            background: #f8fafc;
+            border-radius: 24px 24px 0 0;
+        }
+
+        header h1 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            font-weight: 400;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: -40px auto 40px auto;
+            padding: 0 20px;
+            z-index: 10;
+            position: relative;
+        }
+
+        .deal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid #e2e8f0;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px -10px rgba(2, 132, 199, 0.15);
+            border-color: #bae6fd;
+        }
+
+        .card-header {
+            background: #f1f5f9;
+            padding: 22px 20px;
+            text-align: center;
+            font-weight: 700;
+            color: #1e293b;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
         .card-body {
-            padding: 20px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: space-between;
         }
+
         .card-body ul {
             list-style: none;
-            margin-bottom: 20px;
+            margin-bottom: 24px;
         }
+
         .card-body li {
-            margin-bottom: 8px;
+            margin-bottom: 12px;
             font-size: 0.95rem;
-            color: #555;
+            color: var(--text-muted);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
         }
-        .card-body li::before {
-            content: "✔ ";
-            color: #28a745;
-            font-weight: bold;
+
+        .card-body li svg {
+            width: 18px;
+            height: 18px;
+            fill: #10b981;
+            flex-shrink: 0;
+            margin-top: 3px;
         }
+
+        .card-footer-area {
+            border-top: 1px dashed #e2e8f0;
+            padding-top: 16px;
+        }
+
         .price-tag {
-            font-size: 1.25rem;
-            color: #ff5722;
-            font-weight: bold;
-            margin-bottom: 15px;
+            font-size: 1.15rem;
+            color: var(--accent);
+            font-weight: 800;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
         }
+
+        .price-tag span {
+            font-size: 0.75rem;
+            background: #ffedd5;
+            color: #c2410c;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
         .btn {
             display: block;
             text-align: center;
-            background: #ff5722;
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
             color: white;
             text-decoration: none;
-            padding: 12px;
-            border-radius: 6px;
-            font-weight: bold;
-            transition: background 0.2s;
+            padding: 14px 20px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            box-shadow: 0 4px 12px rgba(249, 115, 22, 0.3);
+            transition: all 0.25s ease;
         }
+
         .btn:hover {
-            background: #e64a19;
+            background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+            box-shadow: 0 6px 16px rgba(249, 115, 22, 0.4);
+            transform: translateY(-2px);
         }
+
         footer {
             text-align: center;
             padding: 30px;
-            color: #777;
+            color: var(--text-muted);
             font-size: 0.9rem;
-            border-top: 1px solid #ddd;
+            background: #ffffff;
+            border-top: 1px solid #e2e8f0;
             margin-top: 40px;
         }
     </style>
@@ -125,43 +213,76 @@
             
             <!-- Card 1: Vé máy bay -->
             <div class="card">
-                <div class="card-header">✈️ Vé Máy Bay Nội Địa & Quốc Tế</div>
+                <div class="card-header"><span>✈️</span> Vé Máy Bay Nội Địa & Quốc Tế</div>
                 <div class="card-body">
                     <ul>
-                        <li>So sánh giá vé hàng trăm hãng hàng không</li>
-                        <li>Cam kết giá tốt nhất, không phí ẩn</li>
-                        <li>Hoàn vé linh hoạt, hỗ trợ 24/7</li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            So sánh giá vé hàng trăm hãng hàng không
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Cam kết giá tốt nhất, không phí ẩn
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Hoàn vé linh hoạt, hỗ trợ 24/7
+                        </li>
                     </ul>
-                    <div class="price-tag">Giảm đến 300K</div>
-                    <a href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" class="btn" target="_blank">Đặt Vé Ngay</a>
+                    <div class="card-footer-area">
+                        <div class="price-tag">Giảm đến 300K <span>Hot Deal</span></div>
+                        <a href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" class="btn" target="_blank">Đặt Vé Ngay</a>
+                    </div>
                 </div>
             </div>
 
             <!-- Card 2: Khách sạn -->
             <div class="card">
-                <div class="card-header">🏨 Đặt Phòng Khách Sạn</div>
+                <div class="card-header"><span>🏨</span> Đặt Phòng Khách Sạn</div>
                 <div class="card-body">
                     <ul>
-                        <li>Hơn 1+ triệu khách sạn toàn cầu</li>
-                        <li>Thanh toán an toàn, đa dạng phương thức</li>
-                        <li>Đánh giá thực tế từ người dùng</li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Hơn 1+ triệu khách sạn toàn cầu
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Thanh toán an toàn, đa dạng phương thức
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Đánh giá thực tế từ người dùng
+                        </li>
                     </ul>
-                    <div class="price-tag">Ưu đãi tới 50%</div>
-                    <a href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" class="btn" target="_blank">Tìm Khách Sạn</a>
+                    <div class="card-footer-area">
+                        <div class="price-tag">Ưu đãi tới 50% <span>Tiết kiệm</span></div>
+                        <a href="https://www.traveloka.com/vi-vn?clickref=1011lAyaVaGF&utm_id=SIUSDi5h&campaign_id=1101l6470&partner_id=1101l160154" class="btn" target="_blank">Tìm Khách Sạn</a>
+                    </div>
                 </div>
             </div>
 
             <!-- Card 3: Tour & Trải nghiệm -->
             <div class="card">
-                <div class="card-header">🎢 Tour, Vé Vui Chơi & X,perience</div>
+                <div class="card-header"><span>🎢</span> Tour, Vé Vui Chơi & X,perience</div>
                 <div class="card-body">
                     <ul>
-                        <li>Vé tham quan các khu giải trí hàng đầu</li>
-                        <li>Tour du lịch trọn gói, tiện lợi</li>
-                        <li>Mã giảm giá độc quyền qua app</li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Vé tham quan các khu giải trí hàng đầu
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Tour du lịch trọn gói, tiện lợi
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Mã giảm giá độc quyền qua app
+                        </li>
                     </ul>
-                    <div class="price-tag">Siêu sale cuối tuần</div>
-                    <a href="https://shorten.asia/rW7kTC41" class="btn" target="_blank">Khám Phá Ngay</a>
+                    <div class="card-footer-area">
+                        <div class="price-tag">Siêu sale cuối tuần <span>Đặc Biệt</span></div>
+                        <a href="https://shorten.asia/rW7kTC41" class="btn" target="_blank">Khám Phá Ngay</a>
+                    </div>
                 </div>
             </div>
 
